@@ -1,0 +1,18 @@
+rootProject.name = 'learn-spring-ai'
+
+include '01-basic:01-openai-chat'
+include '01-basic:02-ollama-chat'
+include '01-basic:03-anthropic-chat'
+
+include '02-prompt-templates'
+include '03-structured-output'
+include '04-chat-memory'
+include '05-rag-vector-store'
+include '06-tool-calling'
+
+include '07-mcp-servers:02-mcp-server-stdio'
+include '07-mcp-servers:03-mcp-server-sse-webflux'
+include '07-mcp-servers:04-mcp-client-stdio'
+include '07-mcp-servers:05-mcp-client-webflux'
+
+

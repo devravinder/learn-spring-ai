@@ -1,0 +1,23 @@
+name: 'rag'
+services:
+  rag-vector-store:
+    image: redis/redis-stack-server:6.2.6-v17
+    container_name: rag-vector-store
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: [ "CMD", "redis-cli", "ping" ]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+
+#  redis-ui:
+#    image: redis/redisinsight:latest
+#    container_name: redis-ui
+#    ports:
+#      - "5540:5540"
+#    healthcheck:
+#      test: [ "CMD", "echo", "Hello" ]
+#      interval: 30s
+#      timeout: 10s
+#      retries: 5
